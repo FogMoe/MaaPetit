@@ -65,6 +65,7 @@ SAFE_PICKUP_LABELS = frozenset({
     "拾取",
     "采集",
     "收获",
+    "采摘",
     "摘取",
     "捡取",
     "拾起",

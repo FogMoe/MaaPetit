@@ -38,6 +38,8 @@ class TestPickupFilter(unittest.TestCase):
         self.assertTrue(detector.is_whitelisted("拾取贝壳"))
         self.assertTrue(detector.is_whitelisted("采集"))
         self.assertTrue(detector.is_whitelisted("收获番茄"))
+        self.assertTrue(detector.is_whitelisted("采摘"))
+        self.assertTrue(detector.is_whitelisted("采摘番茄"))
 
     def test_blacklist_overrides_whitelist(self) -> None:
         detector = PickupDetector(
